@@ -130,7 +130,7 @@
   if end-date == "" {
     start-date
   } else {
-    start-date + " " + $dash.em$ + " " + end-date
+    start-date + " " + sym.dash.em + " " + end-date
   }
 }
 
