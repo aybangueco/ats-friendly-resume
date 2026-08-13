@@ -1,3 +1,5 @@
+
+
 # ats-friendly-resume v0.1.1
 
 ATS friendly resume designed for developers. This was for personal use, there are alternatives but I feel like building my own from scratch and make it more ats friendly.
@@ -109,6 +111,8 @@ Use these to quickly build your resume
   dates: dates-util(start-date: "Sep 2021", end-date: "Jul 2025"),
 )
 ```
+
+> **Note:** This package is also available as a Typst template. You can use it by selecting "ats-friendly-resume" in the Typst editor's new file dialog.
 
 ## Example
 
