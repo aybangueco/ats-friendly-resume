@@ -202,3 +202,18 @@
     bottom-right: dates,
   )
 }
+
+// Certification Component
+#let cert(
+  institution: "",
+  credential: "",
+  dates: "",
+  status: none,
+) = {
+  two-by-two-layout(
+    top-left: strong(institution),
+    top-right: dates,
+    bottom-left: credential,
+    bottom-right: if status != none { status },
+  )
+}
