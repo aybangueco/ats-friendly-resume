@@ -26,7 +26,7 @@
   // These are already defined by default, feel free to omit or edit them
   color-enabled: true,
   text-color: "#000080",
-  font: "PT Sans",
+  font: "New Computer Modern",
   paper: "us-letter",
   author-font-size: 20pt,
   font-size: 10pt,
