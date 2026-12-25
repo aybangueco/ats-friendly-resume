@@ -8,13 +8,13 @@ default:
 
 # generate manual
 doc:
-  # typst compile docs/manual.typ docs/manual.pdf
-  # typst compile docs/thumbnail.typ thumbnail-light.svg
-  # typst compile --input theme=dark docs/thumbnail.typ thumbnail-dark.svg
+  typst compile docs/manual.typ docs/manual.pdf
+  typst compile docs/thumbnail.typ thumbnail-light.svg
+  typst compile --input theme=dark docs/thumbnail.typ thumbnail-dark.svg
 
 # run test suite
 test *args:
-  tt run {{ args }}
+  tt run --no-fail-fast {{ args }}
 
 # update test cases
 update *args:

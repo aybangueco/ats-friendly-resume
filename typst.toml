@@ -1,13 +1,13 @@
 [package]
 name = "ats-friendly-resume"
-version = "0.1.1"
+version = "0.1.2"
 entrypoint = "src/lib.typ"
 authors = ["Ban Gueco"]
 license = "Unlicense"
-description = "A simple ats friendly resume built for developers."
+description = "A simple ats friendly resume built for people in tech."
 repository = "https://github.com/aybangueco/ats-friendly-resume"
-keywords = ["cv", "resume", "developers", "ATS"]
-categories = ["cv"]
+keywords = ["cv", "resume", "ATS", "tech"]
+categories = ["cv", "resume", "tech"]
 # compiler = ""
 exclude = [
   ".github",

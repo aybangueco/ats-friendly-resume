@@ -5,9 +5,9 @@
 #let location = "Gotham, Philippines"
 // #let email = "example@gmail.com"
 // #let phone = "012345672"
-#let linkedin = "linkedin.com/in/example"
+#let linkedin = "linkedin.com/in/aybangueco"
 #let github = "github.com/aybangueco"
-#let portfolio = "aybangueco.vercel.app"
+#let portfolio = "aybangueco.github.io"
 
 #show: resume.with(
   author: name,
@@ -24,7 +24,7 @@
   personal-info-position: center,
   // Document formatting and values
   // These are already defined by default, feel free to omit or edit them
-  color-enabled: false,
+  color-enabled: true,
   text-color: "#000080",
   font: "New Computer Modern",
   paper: "us-letter",
@@ -84,7 +84,6 @@
 #project(
   name: "CityWatch Incident Tracker",
   dates: dates-util(start-date: "Jan 2020", end-date: "Dec 2020"),
-  tech-used: "Next.js | Go | PostgreSQL",
   url: "github.com/aybangueco/citywatch",
 )
 - Developed an incident reporting and response coordination system for municipal operations.
@@ -98,4 +97,19 @@
   location: "Manila, Philippines",
   degree: "Bachelor of Science in Computer Science",
   dates: dates-util(start-date: "Sep 2021", end-date: "Jul 2025"),
+)
+
+== Certifications
+
+#cert(
+  institution: "Google",
+  credential: "Google IT Support Professional Certificate",
+  dates: dates-util(start-date: "Dec 2026", end-date: "Present"),
+  status: "In-Progress",
+)
+
+#cert(
+  institution: "Tesda",
+  credential: "Computer System Servicing NCII",
+  dates: dates-util(start-date: "Dec 2026", end-date: "Present"),
 )
